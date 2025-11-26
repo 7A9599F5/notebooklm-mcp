@@ -74,6 +74,7 @@ class NotebookLMMCPServer {
           resources: {},
           resourceTemplates: {},
           prompts: {}, // Required for completion/complete support in some clients
+          completions: {}, // Required for CompleteRequestSchema handler
           logging: {},
         },
       }
@@ -420,7 +421,7 @@ async function main() {
   // Print banner
   console.error("╔══════════════════════════════════════════════════════════╗");
   console.error("║                                                          ║");
-  console.error("║           NotebookLM MCP Server v1.0.0                   ║");
+  console.error("║           NotebookLM MCP Server v1.1.1                   ║");
   console.error("║                                                          ║");
   console.error("║   Chat with Gemini 2.5 through NotebookLM via MCP       ║");
   console.error("║                                                          ║");
